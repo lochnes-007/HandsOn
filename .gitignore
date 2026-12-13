@@ -14,5 +14,8 @@ __pycache__/
 .env
 .env.local
 
+# Local VS Code settings
+.vscode/
+
 # macOS metadata
 .DS_Store
