@@ -19,3 +19,6 @@ __pycache__/
 
 # macOS metadata
 .DS_Store
+
+# Locally trained housing model
+/my_california_housing_model.pkl
